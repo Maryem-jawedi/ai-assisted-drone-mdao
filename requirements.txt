@@ -1,0 +1,3 @@
+gemseo==6.3.3
+numpy
+ollama
